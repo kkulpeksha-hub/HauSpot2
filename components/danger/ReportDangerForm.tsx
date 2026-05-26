@@ -50,7 +50,6 @@ export function ReportDangerForm({
         latitude:      position.lat,
         longitude:     position.lng,
         description:   (description ?? '').trim(),
-        alert_radius_m: 500,
       })
       onSuccess?.(report)
       onClose?.()
