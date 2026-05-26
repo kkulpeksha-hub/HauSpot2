@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --hau-orange: #F97316;
+  --hau-bg: #F8FAFC;
+  --hau-card: #FFFFFF;
+  --hau-border: #E2E8F0;
+  --hau-border2: #CBD5E1;
+  --hau-text: #0F172A;
+  --hau-text2: #334155;
+  --hau-muted: #64748B;
+  --hau-subtle: #94A3B8;
+  --hau-red: #EF4444;
+  --hau-green: #10B981;
+  --hau-input: #F1F5F9;
+}
+
+html, body {
+  background: var(--hau-bg);
+  color: var(--hau-text);
+  font-family: 'Nunito', sans-serif;
+  height: 100%;
+  overflow: hidden;
+}
+
+#__next, body > div { height: 100%; }
+
+/* Leaflet light theme */
+.leaflet-container { background: #E8EFF5 !important; }
+.leaflet-tile-pane { filter: brightness(1.0); }
+.leaflet-control-attribution { background: rgba(248,250,252,0.9) !important; color: #64748B !important; }
+.leaflet-control-zoom a { background: #FFFFFF !important; color: #334155 !important; border-color: #E2E8F0 !important; box-shadow: 0 1px 4px rgba(0,0,0,0.1) !important; }
+.leaflet-popup-content-wrapper { background: #FFFFFF !important; border: 1px solid #E2E8F0; border-radius: 12px !important; color: #0F172A !important; box-shadow: 0 4px 20px rgba(0,0,0,0.1) !important; }
+.leaflet-popup-tip { background: #FFFFFF !important; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #F1F5F9; }
+::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 2px; }
+
+/* Animations */
+@keyframes bounce { 0%,100% { transform: translateY(-4px); } 50% { transform: translateY(0); } }
+@keyframes ping { 0% { transform: scale(1); opacity: 0.8; } 100% { transform: scale(2.5); opacity: 0; } }
+@keyframes slideDown { from { transform: translateY(-100%); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.animate-bounce    { animation: bounce 1s ease-in-out infinite; }
+.animate-ping      { animation: ping 1.5s ease-out infinite; }
+.animate-slide-down { animation: slideDown 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+.animate-fade-in   { animation: fadeIn 0.3s ease both; }
+.animate-pulse     { animation: pulse 1.5s ease-in-out infinite; }
+
+/* Chat bubbles */
+.bubble-own   { background: linear-gradient(135deg, #F97316, #EA580C); border-radius: 18px 18px 4px 18px; }
+.bubble-other { background: #F1F5F9; border: 1px solid #E2E8F0; border-radius: 18px 18px 18px 4px; }
